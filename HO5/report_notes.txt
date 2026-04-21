@@ -1,0 +1,3 @@
+data cleaning, all columns with numbers to number value, take out all units and convert to float and int where possible
+implement one-hot encoding for string values to still be used
+convert numerics to float, fill Nans with column means
